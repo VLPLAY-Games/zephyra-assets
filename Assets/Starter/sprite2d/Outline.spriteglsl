@@ -1,0 +1,8 @@
+// Inward outline stays inside the sprite geometry; params: thickness pixels, R,G,B.
+vec4 z_sprite_effect(vec4 color, vec2 uv, vec2 localUV, float time, vec4 params) {
+    vec2 d=max(params.x,0.0)/vec2(textureSize(uTex,0));
+    float inner=min(min(z_sprite_sample(uv+vec2(d.x,0)).a,z_sprite_sample(uv-vec2(d.x,0)).a),
+                    min(z_sprite_sample(uv+vec2(0,d.y)).a,z_sprite_sample(uv-vec2(0,d.y)).a));
+    color.rgb=mix(color.rgb,params.yzw,step(inner,.2));
+    return color;
+}

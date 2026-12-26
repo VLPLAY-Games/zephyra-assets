@@ -1,0 +1,381 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "Zephyra original test fixture"
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0,
+        4
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Root",
+      "translation": [
+        0,
+        2.0,
+        0
+      ],
+      "children": [
+        1
+      ]
+    },
+    {
+      "name": "Hip",
+      "children": [
+        2
+      ]
+    },
+    {
+      "name": "Knee",
+      "translation": [
+        0,
+        -1.0,
+        0
+      ],
+      "children": [
+        3
+      ]
+    },
+    {
+      "name": "Foot",
+      "translation": [
+        0,
+        -1.0,
+        0
+      ]
+    },
+    {
+      "name": "Mesh",
+      "mesh": 0,
+      "skin": 0
+    }
+  ],
+  "skins": [
+    {
+      "joints": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "inverseBindMatrices": 4
+    }
+  ],
+  "meshes": [
+    {
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "JOINTS_0": 1,
+            "WEIGHTS_0": 2
+          },
+          "indices": 3,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.1,
+          0.8,
+          1,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.8
+      }
+    }
+  ],
+  "animations": [
+    {
+      "name": "Idle",
+      "samplers": [
+        {
+          "input": 5,
+          "output": 6
+        },
+        {
+          "input": 5,
+          "output": 7
+        }
+      ],
+      "channels": [
+        {
+          "sampler": 0,
+          "target": {
+            "node": 2,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 1,
+          "target": {
+            "node": 0,
+            "path": "translation"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Walk",
+      "samplers": [
+        {
+          "input": 5,
+          "output": 8
+        },
+        {
+          "input": 5,
+          "output": 9
+        }
+      ],
+      "channels": [
+        {
+          "sampler": 0,
+          "target": {
+            "node": 2,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 1,
+          "target": {
+            "node": 0,
+            "path": "translation"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Run",
+      "samplers": [
+        {
+          "input": 5,
+          "output": 10
+        },
+        {
+          "input": 5,
+          "output": 11
+        }
+      ],
+      "channels": [
+        {
+          "sampler": 0,
+          "target": {
+            "node": 2,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 1,
+          "target": {
+            "node": 0,
+            "path": "translation"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Wave",
+      "samplers": [
+        {
+          "input": 5,
+          "output": 12
+        },
+        {
+          "input": 5,
+          "output": 13
+        }
+      ],
+      "channels": [
+        {
+          "sampler": 0,
+          "target": {
+            "node": 2,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 1,
+          "target": {
+            "node": 0,
+            "path": "translation"
+          }
+        }
+      ]
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 96
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 96,
+      "byteLength": 32
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 128,
+      "byteLength": 128
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 256,
+      "byteLength": 24
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 280,
+      "byteLength": 256
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 536,
+      "byteLength": 20
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 556,
+      "byteLength": 80
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 636,
+      "byteLength": 60
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 696,
+      "byteLength": 80
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 776,
+      "byteLength": 60
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 836,
+      "byteLength": 80
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 916,
+      "byteLength": 60
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 976,
+      "byteLength": 80
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1056,
+      "byteLength": 60
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 8,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5121,
+      "count": 8,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 8,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5123,
+      "count": 12,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 4,
+      "type": "MAT4"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5126,
+      "count": 5,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 8,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 9,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 10,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 11,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 12,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 13,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC3"
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 1116,
+      "uri": "data:application/octet-stream;base64,7FE4vgAAAEAAAAAA7FE4PgAAAEAAAAAA7FE4vgAAgD8AAAAA7FE4PgAAgD8AAAAA7FE4vgAAgD8AAAAA7FE4PgAAgD8AAAAA7FE4vgAAAAAAAAAA7FE4PgAAAAAAAAAAAQAAAAEAAAABAAAAAQAAAAIAAAACAAAAAgAAAAIAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAAAAAAAAAAAAgD8AAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAAAAAAAAAAAAgD8AAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAAAAAAAAAAAAAgABAAEAAgADAAQABgAFAAUABgAHAAAAgD8AAAAAAAAAAAAAAAAAAAAAAACAPwAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAADAAAAAAAAAgD8AAIA/AAAAAAAAAAAAAAAAAAAAAAAAgD8AAAAAAAAAAAAAAAAAAAAAAACAPwAAAAAAAAAAAAAAwAAAAAAAAIA/AACAPwAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAgD8AAAAAAAAAAAAAgL8AAAAAAACAPwAAgD8AAAAAAAAAAAAAAAAAAAAAAACAPwAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAAgD8AAAAAAACAPgAAAD8AAEA/AACAPwAAAAAAAAAAAAAAAAAAgD8AAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAACAPwAAAIAAAAAAAAAAAAAAgD8AAACAAAAAAAAAAAAAAIA/AAAAAAAAAEAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAAAAACAP1miXT4AAAAAAAAAAInueT9EbfYjAAAAAAAAAAAAAIA/WaJdvgAAAAAAAAAAie55P0RtdqQAAAAAAAAAAAAAgD8AAAAAAAAAQAAAAAAAAAAAAAAAQAAAgD4AAAAAAAAAQAAAAD8AAAAAAAAAQAAAQD8AAAAAAAAAQAAAgD8AAAAAAAAAAAAAAAAAAIA/Fe/DPgAAAAAAAAAAXoNsP73IXSQAAAAAAAAAAAAAgD8V78O+AAAAAAAAAABeg2w/vcjdpAAAAAAAAAAAAACAPwAAAAAAAABAAAAAAAAAAAAAAABAAAAAPwAAAAAAAABAAACAPwAAAAAAAABAAADAPwAAAAAAAABAAAAAQAAAAAAAAAAAAAAAAAAAgD94jAk/AAAAAAAAAACA6Fc/bC2gJAAAAAAAAAAAAACAP3iMCb8AAAAAAAAAAIDoVz9sLSClAAAAAAAAAAAAAIA/AAAAAAAAAEAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAEAAAAAA"
+    }
+  ]
+}

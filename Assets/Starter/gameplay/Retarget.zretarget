@@ -1,0 +1,6 @@
+ZRETARGET3D 1
+scale 1.5
+bone "Root" "Root"
+bone "Hip" "Hip"
+bone "Knee" "Knee"
+bone "Foot" "Foot"

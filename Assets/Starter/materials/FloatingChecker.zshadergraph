@@ -1,0 +1,25 @@
+ZSHADERGRAPH 1
+name "Floating Checker"
+node 1 output 820 60 0 0 0 0 0 1 ""
+node 2 uv 0 30 0 0 0 0 0 1 ""
+node 3 constant 0 130 0 0 8 8 8 8 ""
+node 4 checker 240 60 0 0 0 0 0 1 ""
+node 5 parameter 240 200 0 0 0.04 0.15 0.65 1 "Color A"
+node 6 parameter 240 300 1 0 1 0.55 0.06 1 "Color B"
+node 7 mix 530 120 0 0 0 0 0 1 ""
+node 8 parameter 530 300 2 0 0.35 0.35 0.35 0.35 "Roughness"
+node 9 time 0 450 0 0 0 0 0 1 ""
+node 10 sine 240 450 0 0 0 0 0 1 ""
+node 11 constant 240 550 0 0 0 0.1 0 0 ""
+node 12 multiply 530 490 0 0 0 0 0 1 ""
+link 2 4 0
+link 3 4 1
+link 5 7 0
+link 6 7 1
+link 4 7 2
+link 7 1 0
+link 8 1 3
+link 9 10 0
+link 10 12 0
+link 11 12 1
+link 12 1 7

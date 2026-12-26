@@ -1,0 +1,4 @@
+ZMAT 1
+name "Floating Checker"
+shader 1 "Assets/Starter/materials/FloatingChecker.zshadergraph"
+surface 1 1 1 1 0 0 0 1 0 0.35 0.5 0.2 0 0 0 1

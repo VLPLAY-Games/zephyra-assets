@@ -1,0 +1,5 @@
+ZMAT 1
+name "Pulse GLSL"
+shader 2 "Assets/Starter/materials/Pulse.glsl"
+surface 1 1 1 1 0 0 0 1 0 0.3 0.5 0.2 0 0 0 1
+parameter 0 0.1 0.4 1 1 1

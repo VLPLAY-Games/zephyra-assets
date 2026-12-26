@@ -1,0 +1,5 @@
+zatlas 1 256 256
+texture "Assets/Starter/sprite2d/Demo.png"
+normal "Assets/Starter/sprite2d/Demo.png.normal.png"
+region "panel" 2 2 64 64
+region "badge" 70 2 48 48

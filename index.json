@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "packages": [{
+    "id": "zephyra.starter",
+    "kind": "assets",
+    "version": "0.1.0",
+    "engine": "0.1.0",
+    "hosts": ["linux-x64", "windows-x64"],
+    "targets": ["desktop"],
+    "dependencies": [],
+    "license": "Apache-2.0",
+    "bytes": 19014,
+    "sha256": "4788524decea5022ad469b64296338315a4da24a9ca236022ebc9bbd29b5cd6d",
+    "url": "https://github.com/VLPLAY-Games/zephyra-assets/releases/download/starter-0.1.0/starter-0.1.0.zip"
+  }]
+}
