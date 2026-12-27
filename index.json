@@ -1,16 +1,41 @@
 {
   "schema": 1,
-  "packages": [{
-    "id": "zephyra.starter",
-    "kind": "assets",
-    "version": "0.1.0",
-    "engine": "0.1.0",
-    "hosts": ["linux-x64", "windows-x64"],
-    "targets": ["desktop"],
-    "dependencies": [],
-    "license": "Apache-2.0",
-    "bytes": 19014,
-    "sha256": "4788524decea5022ad469b64296338315a4da24a9ca236022ebc9bbd29b5cd6d",
-    "url": "https://github.com/VLPLAY-Games/zephyra-assets/releases/download/starter-0.1.0/starter-0.1.0.zip"
-  }]
+  "packages": [
+    {
+      "id": "zephyra.starter",
+      "kind": "assets",
+      "version": "0.1.0",
+      "engine": "0.1.0",
+      "hosts": [
+        "linux-x64",
+        "windows-x64"
+      ],
+      "targets": [
+        "desktop"
+      ],
+      "dependencies": [],
+      "license": "Apache-2.0",
+      "bytes": 19014,
+      "sha256": "4788524decea5022ad469b64296338315a4da24a9ca236022ebc9bbd29b5cd6d",
+      "url": "https://github.com/VLPLAY-Games/zephyra-assets/releases/download/starter-0.1.0/starter-0.1.0.zip",
+      "name": "Zephyra Starter",
+      "folder": "Starter",
+      "description": "26 ready-to-use files. Animate a weighted 2D robot, retarget a 3D character, explore material graphs and try a warm color grade.",
+      "categories": [
+        "Textures",
+        "Materials",
+        "Shaders",
+        "Animation",
+        "Models",
+        "LUT"
+      ],
+      "preview": "Assets/Starter/sprite2d/Demo.png",
+      "contents": [
+        "4 grid textures from 256 to 2048 px",
+        "2 character rigs and locomotion clips",
+        "2D robot, normal maps and sprite atlas",
+        "Material examples, shader graph and warm LUT"
+      ]
+    }
+  ]
 }
